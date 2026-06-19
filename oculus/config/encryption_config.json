@@ -1,0 +1,85 @@
+{
+  "encryption": {
+    "algorithm": "AES-256-CBC",
+    "key_size": 256,
+    "block_size": 16,
+    "salt_size": 32,
+    "iv_size": 16,
+    "pbkdf2_iterations": 100000,
+    "key_derivation": "PBKDF2-SHA256",
+    "hmac_algorithm": "SHA256"
+  },
+  "keys": {
+    "directory": "oculus/keys",
+    "private_key_file": "private_key.pem",
+    "public_key_file": "public_key.pem",
+    "master_key_file": "master_key.bin",
+    "key_rotation_days": 90,
+    "backup_enabled": true,
+    "backup_directory": "oculus/keys/backup"
+  },
+  "tls": {
+    "version": "TLSv1.3",
+    "ciphers": [
+      "ECDHE-RSA-AES256-GCM-SHA384",
+      "ECDHE-RSA-AES128-GCM-SHA256"
+    ],
+    "certificate_verification": true,
+    "hostname_verification": true
+  },
+  "contexts": {
+    "medical": {
+      "description": "Медицинские данные пациентов",
+      "encryption_required": true,
+      "audit_enabled": true,
+      "retention_days": 2555
+    },
+    "biometric": {
+      "description": "Биометрические данные (изображения глаз)",
+      "encryption_required": true,
+      "audit_enabled": true,
+      "retention_days": 2555
+    }
+  },
+  "audit": {
+    "enabled": true,
+    "log_level": "INFO",
+    "log_file": "oculus/logs/encryption_audit.log",
+    "max_log_size_mb": 100,
+    "backup_count": 5,
+    "operations_to_log": [
+      "encrypt",
+      "decrypt",
+      "access",
+      "key_rotation",
+      "backup"
+    ]
+  },
+  "database": {
+    "encryption_metadata_table": "encryption_metadata",
+    "audit_log_table": "encryption_audit_log",
+    "enable_row_level_security": true,
+    "backup_encrypted_data": true
+  },
+  "compliance": {
+    "federal_law_152": true,
+    "medical_standards": true,
+    "biometric_protection": true,
+    "audit_requirements": true,
+    "data_retention": true
+  },
+  "performance": {
+    "async_encryption": true,
+    "key_caching": true,
+    "batch_processing": true,
+    "compression_before_encryption": true,
+    "max_file_size_mb": 100
+  },
+  "security": {
+    "secure_key_storage": true,
+    "key_escrow": false,
+    "hardware_security_module": false,
+    "key_splitting": false,
+    "zero_knowledge_proofs": false
+  }
+} 

@@ -1,0 +1,310 @@
+{
+  "device": {
+    "type": "biomicroscopy_anterior",
+    "biomicroscopy_anterior": {
+      "input_devices": ["cam"],
+      "output_devices": ["led"]
+    }
+  },
+  "config": {
+    "cam": {
+      "type": "dual",
+      "params": {
+        "default": {
+          "type": "stereo",
+          "index": 0,
+          "format": "MJPG",
+          "width": 800,
+          "height": 600,
+          "fps": 30,
+          "brightness": "0",
+          "contrast": "0",
+          "saturation": "64",
+          "hue": "0",
+          "gamma": "100",
+          "gain": "110",
+          "white_balance_temperature_auto": "1",
+          "white_balance_temperature": "4600",
+          "sharpness": "0",
+          "exposure_auto": "3",
+          "exposure_absolute": "156",
+          "backlight_compensation": "80",
+          "autofocus_absolute": "512"
+        },
+        "right": {
+          "type": "dual",
+          "index": 0,
+          "buffer": 1,
+          "cpu": 2,
+          "format": "MJPG",
+          "width": 1920,
+          "height": 1080,
+          "fps": 120,
+          "brightness": "0",
+          "contrast": "0",
+          "saturation": "64",
+          "hue": "0",
+          "gamma": "100",
+          "gain": "100",
+          "white_balance_temperature_auto": "0",
+          "white_balance_temperature": "4600",
+          "sharpness": "0",
+          "exposure_auto": "3",
+          "exposure_absolute": "156",
+          "backlight_compensation": "80",
+          "focus_auto": "0",
+          "focus_absolute": "512"
+        },
+        "left": {
+          "type": "dual",
+          "index": 2,
+          "buffer": 1,
+          "cpu": 3,
+          "format": "MJPG",
+          "width": 1920,
+          "height": 1080,
+          "fps": 120,
+          "brightness": "0",
+          "contrast": "0",
+          "saturation": "64",
+          "hue": "0",
+          "gamma": "100",
+          "gain": "110",
+          "white_balance_temperature_auto": "0",
+          "white_balance_temperature": "4600",
+          "sharpness": "0",
+          "exposure_auto": "3",
+          "exposure_absolute": "156",
+          "backlight_compensation": "80",
+          "focus_auto": "0",
+          "focus_absolute": "512"
+        },
+        "stereo": {
+          "type": "stereo",
+          "index": 0,
+          "buffer": 1,
+          "cpu": 2,
+          "format": "MJPG",
+          "width": 800,
+          "height": 600,
+          "fps": 30,
+          "brightness": "0",
+          "contrast": "0",
+          "saturation": "64",
+          "hue": "0",
+          "gamma": "100",
+          "gain": "100",
+          "white_balance_temperature_auto": "0",
+          "white_balance_temperature": "4600",
+          "sharpness": "0",
+          "exposure_auto": "3",
+          "exposure_absolute": "156",
+          "backlight_compensation": "80",
+          "capabilities": {
+            "MJPG": {
+              "3840x1080": [5.0, 10.0, 15.0, 20.0, 25.0, 30.0, 60.0],
+              "2560x720": [5.0, 10.0, 15.0, 20.0, 25.0, 30.0, 60.0],
+              "1600x600": [5.0, 10.0, 15.0, 20.0, 25.0, 30.0, 60.0],
+              "1280x480": [5.0, 10.0, 15.0, 20.0, 25.0, 30.0, 60.0],
+              "640x240": [5.0, 10.0, 15.0, 20.0, 25.0, 30.0, 60.0]
+            },
+            "YUYV": {
+              "3840x1080": [1.0],
+              "2560x720": [5.0],
+              "1600x600": [5.0, 10.0],
+              "1280x480": [5.0, 10.0, 15.0],
+              "640x240": [5.0, 10.0, 15.0, 20.0, 25.0, 30.0, 60.0]
+            }
+          }
+        }
+      }
+    },
+    "led": {
+      "ring": {"0": "2", "45": "10", "90": "5", "135": "11", "180": "6", "225": "7", "270": "8", "315": "9"},
+      "cams": {"white": "25", "red": "27", "green": "26", "blue": "24", "ir": "23"}
+    },
+    "adc": {
+      "switch": {
+        "chanel": 0,
+        "gain": 1
+      },
+      "light_sensor": {
+        "chanel": 1,
+        "gain": 1
+      }
+    },
+    "mode": {
+      "redness": {
+        "cam": {
+          "format": "MJPG",
+          "fps":  30,
+          "width": 3840,
+          "height": 2160,
+          "step_1": {
+            "brightness": "0",
+            "contrast": "0",
+            "saturation": "64",
+            "hue": "0",
+            "gamma": "100",
+            "gain": "100",
+            "white_balance_temperature_auto": "0",
+            "white_balance_temperature": "4600",
+            "sharpness": "0",
+            "exposure_auto": "3",
+            "exposure_absolute": "156",
+            "backlight_compensation": "80"
+          },
+          "step_2": {
+            "brightness": "0",
+            "contrast": "0",
+            "saturation": "64",
+            "hue": "0",
+            "gamma": "100",
+            "gain": "100",
+            "white_balance_temperature_auto": "0",
+            "white_balance_temperature": "4600",
+            "sharpness": "0",
+            "exposure_auto": "3",
+            "exposure_absolute": "156",
+            "backlight_compensation": "80"
+          },
+          "step_3": {
+            "brightness": "0",
+            "contrast": "0",
+            "saturation": "64",
+            "hue": "0",
+            "gamma": "100",
+            "gain": "10",
+            "white_balance_temperature_auto": "0",
+            "white_balance_temperature": "4600",
+            "sharpness": "0",
+            "exposure_auto": "3",
+            "exposure_absolute": "156",
+            "backlight_compensation": "80"
+          },
+          "step_4": {
+            "brightness": "0",
+            "contrast": "0",
+            "saturation": "64",
+            "hue": "0",
+            "gamma": "100",
+            "gain": "10",
+            "white_balance_temperature_auto": "0",
+            "white_balance_temperature": "4600",
+            "sharpness": "0",
+            "exposure_auto": "3",
+            "exposure_absolute": "156",
+            "backlight_compensation": "80"
+          }
+        }
+      },
+      "pupillometry": {
+        "cam": {
+          "format": "MJPG",
+          "fps": 120,
+          "width": 800,
+          "height": 600,
+          "brightness": "0",
+          "contrast": "0",
+          "saturation": "64",
+          "hue": "0",
+          "gamma": "100",
+          "gain": "110",
+          "white_balance_temperature_auto": "0",
+          "white_balance_temperature": "4600",
+          "sharpness": "0",
+          "exposure_auto": "3",
+          "exposure_absolute": "156",
+          "backlight_compensation": "80"
+        }
+      },
+      "odg": {
+        "cam": {
+          "format": "MJPG",
+          "fps": 120,
+          "width": 800,
+          "height": 600,
+          "brightness": "0",
+          "contrast": "0",
+          "saturation": "64",
+          "hue": "0",
+          "gamma": "100",
+          "gain": "110",
+          "white_balance_temperature_auto": "0",
+          "white_balance_temperature": "4600",
+          "sharpness": "0",
+          "exposure_auto": "3",
+          "exposure_absolute": "156",
+          "backlight_compensation": "80"
+        }
+      },
+      "dataset": {
+        "cam": {
+          "format": "MJPG",
+          "fps":  30,
+          "width": 1920,
+          "height": 1080,
+          "brightness": "0",
+          "contrast": "0",
+          "saturation": "64",
+          "hue": "0",
+          "gamma": "100",
+          "gain": "0",
+          "white_balance_temperature_auto": "0",
+          "white_balance_temperature": "4600",
+          "sharpness": "0",
+          "exposure_auto": "3",
+          "exposure_absolute": "156",
+          "backlight_compensation": "80"
+        }
+      }
+    },
+    "api": {
+      "bd": {
+        "enable": "true",
+        "type": "pgsql",
+        "mssql": {
+          "dsn": "",
+          "user": "",
+          "password": "",
+          "database": ""
+        },
+        "pgsql": {
+          "host": "",
+          "port": "",
+          "user": "",
+          "password": "",
+          "database": ""
+        },
+        "sqlite": {
+          "database": "data.db"
+        }
+      },
+      "share": {
+        "enable": "true",
+        "server": "",
+        "port": "",
+        "share": "",
+        "username": "",
+        "password": ""
+      },
+      "ftp": {
+        "enable": "false",
+        "host": "",
+        "path": "",
+        "username": "",
+        "password": ""
+      },
+      "email": {
+        "enable": "false",
+        "host": "",
+        "login": "",
+        "password": ""
+      },
+      "tg": {
+        "enable": "false",
+        "token": ""
+      }
+    }
+  }
+}
